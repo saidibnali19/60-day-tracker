@@ -1,0 +1,57 @@
+:root {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+        Arial;
+}
+
+html,
+body {
+    height: 100svh;
+    margin: 0;
+}
+
+body {
+    color: #222;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    min-height: 100svh; /* fill viewport */
+    max-height: 100svh; /* cap at 100svh */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow: hidden;
+}
+
+.chart-wrap {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto; /* grow/shrink inside main */
+    min-height: 0; /* allow child overflow handling */
+}
+
+canvas {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+}
+
+.summary {
+    background: #fafafa;
+    border: 1px solid #eee;
+    padding: 12px;
+    border-radius: 6px;
+    max-width: 320px;
+    overflow: auto;
+}
+
+@media (max-width: 700px) {
+    .chart-wrap {
+        flex-direction: column;
+    }
+}
